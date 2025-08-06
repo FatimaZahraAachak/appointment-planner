@@ -1,0 +1,94 @@
+/* Conteneur général */
+.page-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* TITRES DE SECTIONS */
+.form-section h2,
+.list-section h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    color: #4a90e2;
+    border-bottom: 2px solid #e6e6e6;
+    padding-bottom: 0.3rem;
+}
+
+/* FORMULAIRE */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: 1.5rem;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+form:hover {
+    transform: scale(1.01);
+}
+
+/* INPUTS & SELECT */
+input,
+select {
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+/* BOUTON */
+button,
+input[type="submit"] {
+    background-color: #4a90e2;
+    color: white;
+    padding: 0.7rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #3b7dc4;
+    transform: translateY(-2px);
+}
+
+/* LISTE */
+.list-section {
+    margin-top: 2rem;
+}
+
+/* TILE (éléments individuels) */
+.tile {
+    background: white;
+    margin: 0.6rem 0;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.tile:hover {
+    background-color: #f9f9f9;
+    transform: translateX(3px);
+}
+
+.tile-title {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.3rem;
+}
